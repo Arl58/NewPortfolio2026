@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "eyebrow": "About",
+    "heading": "Abraham Lopez",
+    "subheading": "Photographer & Videographer based in Albuquerque, NM"
+  },
+  "story": {
+    "heading": "The Story",
+    "paragraphs": [
+      {
+        "id": "p1",
+        "text": "I come from an immigrant family, and growing up, I was surrounded by examples of hard work, dedication, and perseverance. My family taught me that nothing meaningful is handed to you, you have to work for it, stay committed, and take pride in what you create."
+      },
+      {
+        "id": "p2",
+        "text": "My education at the University of New Mexico has played an important role in shaping me as a digital media creator. Through my studies, I have learned key aspects of digital media, from visual storytelling and production to the technical skills needed to bring creative ideas to life.\n\nMy time at UNM has allowed me to develop not only my technical abilities, but also my creative voice. I’ve learned how to approach projects with intention, solve problems creatively, and understand the process behind creating meaningful digital content."
+      },
+      {
+        "id": "p3",
+        "text": "I believe everyone and every business has a story worth sharing. My passion is helping you bring that story to life through meaningful, authentic, and creative digital media."
+      }
+    ]
+  },
+  "approach": {
+    "heading": "Approach",
+    "items": [
+      {
+        "id": "a1",
+        "title": "Light First",
+        "description": "Every shot begins with understanding the light — natural, artificial, or somewhere in between."
+      },
+      {
+        "id": "a2",
+        "title": "Authentic Moments",
+        "description": "I don't manufacture emotion. I create the conditions for it and stay ready."
+      },
+      {
+        "id": "a3",
+        "title": "Cinematic Vision",
+        "description": "Stills and motion inform each other in my work. Every frame is composed like a scene."
+      }
+    ]
+  },
+  "credentials": {
+    "heading": "Experience",
+    "items": [
+      {
+        "id": "c1",
+        "label": "Based in",
+        "value": "Albuquerque, New Mexico"
+      },
+      {
+        "id": "c2",
+        "label": "Specialties",
+        "value": "Portraits, Landscapes, Street, Documentary, Narrative Film"
+      },
+      {
+        "id": "c3",
+        "label": "Available for",
+        "value": "Photography, Film, Creative Collaborations"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Let's Work Together",
+    "body": "Open to photography, film, and creative collaborations.",
+    "buttonLabel": "Get in Touch"
+  }
+}

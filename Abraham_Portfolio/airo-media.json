@@ -1,0 +1,1351 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-fcdfa9eb.png",
+    "searchQuery": "logo/horizontal",
+    "alternatives": [
+      "/airo-assets/uploads/uploads-hero-chatgpt-image-sep-11-2026-05-20-10-am-77627c98.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png",
+      "/airo-assets/uploads/logo-horizontal-0cc01a15.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-transparent-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-transparent-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-mug-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-card-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-tshirt-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-box-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-mug-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-card-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-tshirt-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/0d953190-b623-4645-8aaa-65b73f08a693/horizontal-mockup-box-dd2ea603-ed30-490d-94cc-aec003dad730/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-11T10:05:08.190Z",
+    "lastUpdated": "2026-09-11T11:25:57.317Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-0cc01a15.png": "2ddtqrozew_1789125266691_file_j3Ya_W20Z6.png",
+      "/airo-assets/uploads/logo-horizontal-fcdfa9eb.png": "2ddtqrozew_1789125931059_file_XXz_dgcMj5.png"
+    },
+    "uploadContentHash": "e997bad18bb435c30d5a7d2b4b1e44ee886d23f7e324edfefa3dddc13c35e7cc",
+    "naturalOrientation": "horizontal",
+    "caption": "logo/horizontal"
+  },
+  "pages/home/photo-portrait-solo": {
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289933114",
+    "searchQuery": "male portrait dark cinematic dramatic side lighting studio",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2248147182",
+      "https://img1.wsimg.com/isteam/getty/2292051230"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:09.495Z",
+    "lastUpdated": "2026-09-11T10:09:27.184Z",
+    "gettyId": "2289933114",
+    "alternativeGettyIds": [
+      "2248147182",
+      "2292051230"
+    ]
+  },
+  "pages/home/photo-commercial": {
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266694594",
+    "searchQuery": "nature landscape mountain fog dramatic cinematic photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1140250725",
+      "https://img1.wsimg.com/isteam/getty/2283199641"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:10.312Z",
+    "lastUpdated": "2026-09-11T10:09:13.067Z",
+    "gettyId": "2266694594",
+    "alternativeGettyIds": [
+      "1140250725",
+      "2283199641"
+    ]
+  },
+  "pages/home/video-commercial-thumb": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1501462495",
+    "searchQuery": "short film narrative cinematic dark moody scene storytelling",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2268813170",
+      "https://img1.wsimg.com/isteam/getty/2184696017"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:11.099Z",
+    "lastUpdated": "2026-09-11T10:09:45.748Z",
+    "gettyId": "1501462495",
+    "alternativeGettyIds": [
+      "2268813170",
+      "2184696017"
+    ]
+  },
+  "pages/home/photo-couple-portrait": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2199609399",
+    "searchQuery": "dramatic portrait photography dark studio moody lighting editorial",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1722239027",
+      "https://img1.wsimg.com/isteam/getty/1207303038"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:11.334Z",
+    "lastUpdated": "2026-09-11T10:09:04.913Z",
+    "gettyId": "2199609399",
+    "alternativeGettyIds": [
+      "1722239027",
+      "1207303038"
+    ]
+  },
+  "pages/home/video-wedding-thumb": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2246674902",
+    "searchQuery": "documentary film production cinematic dark moody behind scenes camera",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2105995601",
+      "https://img1.wsimg.com/isteam/getty/1464300655"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:12.195Z",
+    "lastUpdated": "2026-09-11T10:09:38.353Z",
+    "gettyId": "2246674902",
+    "alternativeGettyIds": [
+      "2105995601",
+      "1464300655"
+    ]
+  },
+  "pages/home/photo-wedding-1": {
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260912486",
+    "searchQuery": "street photography urban dark moody cinematic city night",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/941531718",
+      "https://img1.wsimg.com/isteam/getty/2274923636"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:14.008Z",
+    "lastUpdated": "2026-09-11T10:08:57.109Z",
+    "gettyId": "2260912486",
+    "alternativeGettyIds": [
+      "941531718",
+      "2274923636"
+    ]
+  },
+  "pages/home/photo-wedding-reception": {
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227886181",
+    "searchQuery": "architecture interior dark moody editorial photography",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2157211785",
+      "https://img1.wsimg.com/isteam/getty/2170561826"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:15.689Z",
+    "lastUpdated": "2026-09-11T10:09:20.779Z",
+    "gettyId": "2227886181",
+    "alternativeGettyIds": [
+      "2157211785",
+      "2170561826"
+    ]
+  },
+  "pages/home/video-event-thumb": {
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2272136010",
+    "searchQuery": "music video production dark cinematic moody concert stage lights",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232076065",
+      "https://img1.wsimg.com/isteam/getty/1220559742"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:16.015Z",
+    "lastUpdated": "2026-09-11T10:09:51.625Z",
+    "gettyId": "2272136010",
+    "alternativeGettyIds": [
+      "2232076065",
+      "1220559742"
+    ]
+  },
+  "pages/home/hero": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-abq-skyline.jpg",
+    "searchQuery": "city skyline silhouette golden sunset",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2255779462",
+      "https://img1.wsimg.com/isteam/getty/2260769809",
+      "https://img1.wsimg.com/isteam/getty/1087557352",
+      "https://img1.wsimg.com/isteam/getty/1163170056",
+      "https://img1.wsimg.com/isteam/getty/836058960"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-11T10:05:16.303Z",
+    "lastUpdated": "2026-10-23T22:04:23.389Z",
+    "alternativeGettyIds": [
+      "2255779462",
+      "2260769809",
+      "1087557352",
+      "1163170056",
+      "836058960"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-hero-8ea861fb.jpg": "2ddtqrozew_1789123182443_file_Qw7IaZcb5l.jpg"
+    },
+    "uploadContentHash": "655a546e4cfb79c415c76b825d080e10e501ccb32eeff283c313c9d70e27f2a5",
+    "caption": "city skyline silhouette golden sunset",
+    "resizedUrl": "/airo-assets/uploads/variants/af44d37d888889fcb4378510d2c7cc2a.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-hero-8ea861fb.jpg",
+      "sourceBytes": 240058,
+      "requestedSize": {
+        "width": 1920,
+        "height": 1080,
+        "fit": "cover"
+      }
+    }
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png",
+    "searchQuery": "favicon",
+    "alternatives": [],
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png": {
+        "sessionId": "e7c9e341-5189-4ab0-ab6b-3662e31bad64",
+        "logoId": "b21e7c39-f6b4-4e8a-ad98-d23a90e26e78",
+        "groupId": "da4ac908-06d6-4227-acf8-9440120e9878"
+      }
+    },
+    "logoGroupId": "da4ac908-06d6-4227-acf8-9440120e9878",
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-original-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png"
+    },
+    "userModified": false,
+    "createdAt": "2026-09-11T10:05:23.933Z",
+    "lastUpdated": "2026-09-11T10:05:38.104Z",
+    "surfaceMode": "dark",
+    "generatedForSurfaceColor": "#0a0a0a",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png"
+  },
+  "gallery/portrait-1": {
+    "requestedSize": {
+      "width": 600,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2221999984",
+    "searchQuery": "portrait photography dramatic studio dark moody woman",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2249929752",
+      "https://img1.wsimg.com/isteam/getty/2183518372"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:21:10.752Z",
+    "lastUpdated": "2026-09-11T10:21:10.752Z",
+    "gettyId": "2221999984",
+    "alternativeGettyIds": [
+      "2249929752",
+      "2183518372"
+    ]
+  },
+  "gallery/portrait-2": {
+    "requestedSize": {
+      "width": 600,
+      "height": 900,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1312641452",
+    "searchQuery": "cinematic portrait man dark background side lighting",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1390019369",
+      "https://img1.wsimg.com/isteam/getty/1310128587"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-11T10:21:15.969Z",
+    "lastUpdated": "2026-09-11T10:21:15.969Z",
+    "gettyId": "1312641452",
+    "alternativeGettyIds": [
+      "1390019369",
+      "1310128587"
+    ]
+  },
+  "pages/about/hero": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-abraham.jpg",
+    "searchQuery": "bearded man operating professional video camera",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2289483521",
+      "https://img1.wsimg.com/isteam/getty/2264966238",
+      "https://img1.wsimg.com/isteam/getty/2157557096"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-11T10:48:42.439Z",
+    "lastUpdated": "2026-10-23T22:04:23.389Z",
+    "alternativeGettyIds": [
+      "2289483521",
+      "2264966238",
+      "2157557096"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-about-hero-02695ee5.jpg": "2ddtqrozew_1789591291632_file_HMVTyiYRbS.jpg"
+    },
+    "uploadContentHash": "1e91f89c19ed77fcc2413e8ac90bbe330fc2f6a5569a23abbf682b696dc3d4f9",
+    "caption": "bearded man operating professional video camera",
+    "resizedUrl": "/airo-assets/uploads/variants/797e2b953c61b3b874d97c3e2cad9765.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-about-hero-02695ee5.jpg",
+      "sourceBytes": 180828,
+      "requestedSize": {
+        "width": 1920,
+        "height": 800,
+        "fit": "cover"
+      }
+    }
+  },
+  "uploads/hero-chatgpt-image-sep-11-2026-05-20-10-am": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-chatgpt-image-sep-11-2026-05-20-10-am-77627c98.png",
+    "searchQuery": "elegant serif letters a and l logo",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-11T11:20:47.044Z",
+    "lastUpdated": "2026-09-11T11:20:47.044Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-chatgpt-image-sep-11-2026-05-20-10-am-77627c98.png": "2ddtqrozew_1789125646394_file_El4FC68Te6.png"
+    },
+    "uploadContentHash": "6324357fe0f4b586f99e97ef98846fd1984b9157600e4bef2ea87bba375b9926",
+    "caption": "elegant serif letters a and l logo"
+  },
+  "gallery/photo-5": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2288203910",
+    "searchQuery": "landscape desert southwest dramatic sky cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2288209140",
+      "https://img1.wsimg.com/isteam/getty/2288210134"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:01.510Z",
+    "lastUpdated": "2026-09-13T19:23:01.510Z",
+    "gettyId": "2288203910",
+    "alternativeGettyIds": [
+      "2288209140",
+      "2288210134"
+    ]
+  },
+  "gallery/photo-7": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2149145835",
+    "searchQuery": "black and white portrait dramatic shadow cinematic",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1014730686",
+      "https://img1.wsimg.com/isteam/getty/2294130135"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:02.823Z",
+    "lastUpdated": "2026-09-13T19:23:02.823Z",
+    "gettyId": "2149145835",
+    "alternativeGettyIds": [
+      "1014730686",
+      "2294130135"
+    ]
+  },
+  "gallery/photo-6": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1324295063",
+    "searchQuery": "editorial fashion dark moody cinematic indoor",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/143917005",
+      "https://img1.wsimg.com/isteam/getty/2109864009"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:03.728Z",
+    "lastUpdated": "2026-09-13T19:23:03.728Z",
+    "gettyId": "1324295063",
+    "alternativeGettyIds": [
+      "143917005",
+      "2109864009"
+    ]
+  },
+  "gallery/photo-4": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2249929752",
+    "searchQuery": "dramatic portrait woman dark cinematic lighting",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2150764020",
+      "https://img1.wsimg.com/isteam/getty/2150764022"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:04.042Z",
+    "lastUpdated": "2026-09-13T19:23:04.042Z",
+    "gettyId": "2249929752",
+    "alternativeGettyIds": [
+      "2150764020",
+      "2150764022"
+    ]
+  },
+  "gallery/photo-8": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2285370279",
+    "searchQuery": "urban architecture night long exposure moody dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2265549535",
+      "https://img1.wsimg.com/isteam/getty/2277571859"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:04.825Z",
+    "lastUpdated": "2026-09-13T19:23:04.825Z",
+    "gettyId": "2285370279",
+    "alternativeGettyIds": [
+      "2265549535",
+      "2277571859"
+    ]
+  },
+  "gallery/photo-3": {
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1214742536",
+    "searchQuery": "cinematic street photography night urban moody",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2194566593",
+      "https://img1.wsimg.com/isteam/getty/2231151484"
+    ],
+    "userModified": false,
+    "createdAt": "2026-09-13T19:23:05.912Z",
+    "lastUpdated": "2026-09-13T19:23:05.912Z",
+    "gettyId": "1214742536",
+    "alternativeGettyIds": [
+      "2194566593",
+      "2231151484"
+    ]
+  },
+  "uploads/hero-14c8a34c-7162-4477-a817-5f73ed0520e4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-14c8a34c-7162-4477-a817-5f73ed0520e4-422c9564.jpg",
+    "searchQuery": "person standing by river winter landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:30.850Z",
+    "lastUpdated": "2026-09-16T18:42:30.850Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-14c8a34c-7162-4477-a817-5f73ed0520e4-422c9564.jpg": "2ddtqrozew_1789584148464_file_RzCiw5tLf3.JPG"
+    },
+    "uploadContentHash": "da3e6eecefcbee3c6963bea4515c082fe40f6b2e41a22ce1502ef65fb162a599",
+    "caption": "person standing by river winter landscape"
+  },
+  "uploads/hero-dsc00368": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00368-6f23afcf.jpg",
+    "searchQuery": "man holding french bulldog with cash",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:32.956Z",
+    "lastUpdated": "2026-09-16T18:42:32.956Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc00368-6f23afcf.jpg": "2ddtqrozew_1789584148472_file__yLQbyVeuY.JPG"
+    },
+    "uploadContentHash": "705cbd287697172bfaea44c8ba47ed277735d41ca87582d684249e7fd4888091",
+    "caption": "man holding french bulldog with cash"
+  },
+  "uploads/hero-dsc00372": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00372-a8e91e8c.jpg",
+    "searchQuery": "man holding french bulldog with cash",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:35.305Z",
+    "lastUpdated": "2026-09-16T18:42:35.305Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc00372-a8e91e8c.jpg": "2ddtqrozew_1789584148485_file_QQ5oFi1Dok.JPG"
+    },
+    "uploadContentHash": "fb03114fcdeea6116d29590ef940f5cdb598688046a28e601fe0dc5fcfdfac64",
+    "caption": "man holding french bulldog with cash"
+  },
+  "uploads/hero-dsc00428": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00428-4a6a3b3b.jpg",
+    "searchQuery": "man holding cat on dark stairway",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:36.891Z",
+    "lastUpdated": "2026-09-16T18:42:36.891Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc00428-4a6a3b3b.jpg": "2ddtqrozew_1789584148493_file_I8U_RLr1Mz.JPG"
+    },
+    "uploadContentHash": "eedd3d65300d7061df662dd434767af56237a38c8f65e5519770b78dd16e6bb0",
+    "caption": "man holding cat on dark stairway"
+  },
+  "uploads/hero-dsc00433": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00433-022b76a1.jpg",
+    "searchQuery": "young man holding bird at night",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:38.311Z",
+    "lastUpdated": "2026-09-16T18:42:38.311Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc00433-022b76a1.jpg": "2ddtqrozew_1789584148500_file_72RjbNrwU2.JPG"
+    },
+    "uploadContentHash": "5b58452689b50cb3152f1f795bca2d8508605431d47a22046e5f8ca109b6c026",
+    "caption": "young man holding bird at night"
+  },
+  "uploads/hero-dsc01402": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01402-20c36696.jpg",
+    "searchQuery": "couple posing overlooking city landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:40.715Z",
+    "lastUpdated": "2026-09-16T18:42:40.715Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc01402-20c36696.jpg": "2ddtqrozew_1789584150278_file_37PcGkvFhM.JPEG"
+    },
+    "uploadContentHash": "e5b123a536cd1596c741a93ab2819c4f1bcce13e8d8160aac11cf7535b0a4d30",
+    "caption": "couple posing overlooking city landscape"
+  },
+  "uploads/hero-dsc01622": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01622-ec9537ba.jpg",
+    "searchQuery": "red demon statue holding fan night",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:42:41.839Z",
+    "lastUpdated": "2026-09-16T18:42:41.839Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc01622-ec9537ba.jpg": "2ddtqrozew_1789584150285_file_MYyiuDnr7A.JPG"
+    },
+    "uploadContentHash": "d48ceba3d2a5a2369cff199760d528fe58c73c9edf634205f5bc62ca86c52f1a",
+    "caption": "red demon statue holding fan night"
+  },
+  "uploads/hero-img-0991": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-0991-05fc6b74.jpg",
+    "searchQuery": "crescent moon with cratered surface",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:23.818Z",
+    "lastUpdated": "2026-09-16T18:43:23.818Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-0991-05fc6b74.jpg": "2ddtqrozew_1789584198871_file_5r736DaEF-.JPG"
+    },
+    "uploadContentHash": "d06ac3957dbd2113182b299610dc4e22474126fcac735b8d7fb72aae92dc62b0",
+    "caption": "crescent moon with cratered surface"
+  },
+  "uploads/hero-img-4879": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-4879-f92666ff.jpg",
+    "searchQuery": "wrestler performing flip on mat gymnasium",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:24.463Z",
+    "lastUpdated": "2026-09-16T18:43:24.463Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-4879-f92666ff.jpg": "2ddtqrozew_1789584198877_file_H4IJUsBSFe.JPG"
+    },
+    "uploadContentHash": "b0ac82a623dd8d88730d87ed4bc29f1794262d68cd7e729c9630a71672508934",
+    "caption": "wrestler performing flip on mat gymnasium"
+  },
+  "uploads/hero-img-5993": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-5993-49fbd6ce.jpg",
+    "searchQuery": "packed football stadium game day",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:27.778Z",
+    "lastUpdated": "2026-09-16T18:43:27.778Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-5993-49fbd6ce.jpg": "2ddtqrozew_1789584198886_file_4paG0OxsyB.JPG"
+    },
+    "uploadContentHash": "bf3f2e8b76d148d2e81ede8454207e26854267ee9d2257e9950cf63175a24bf0",
+    "caption": "packed football stadium game day"
+  },
+  "uploads/hero-img-6797": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6797-6abeb909.jpg",
+    "searchQuery": "man sitting on stairs blue neon lighting",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:29.814Z",
+    "lastUpdated": "2026-09-16T18:43:29.814Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-6797-6abeb909.jpg": "2ddtqrozew_1789584198899_file_4Ix7OeTZRV.JPG"
+    },
+    "uploadContentHash": "f0f0130e169338d0e1056a2d70152589b1450c635b34837318e98953fb2d0544",
+    "caption": "man sitting on stairs blue neon lighting"
+  },
+  "uploads/hero-img-6798": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6798-2b57d4f8.jpg",
+    "searchQuery": "man wearing sunglasses holding money neon",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:31.835Z",
+    "lastUpdated": "2026-09-16T18:43:31.835Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-6798-2b57d4f8.jpg": "2ddtqrozew_1789584198905_file_a_AVW9eSyK.JPG"
+    },
+    "uploadContentHash": "06409c151651cf477695911e10d04d96fcbf0a934e33421c4669d287b4c619fd",
+    "caption": "man wearing sunglasses holding money neon"
+  },
+  "uploads/hero-img-6799": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6799-91e0c119.jpg",
+    "searchQuery": "man displaying cash neon stairwell",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:33.955Z",
+    "lastUpdated": "2026-09-16T18:43:33.955Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-6799-91e0c119.jpg": "2ddtqrozew_1789584201645_file_1ZDdRoMvEm.JPG"
+    },
+    "uploadContentHash": "ea627cdc64cb5e63692506ca1e43787432462e4f23055a7bf56b21877ab9d65e",
+    "caption": "man displaying cash neon stairwell"
+  },
+  "uploads/hero-img-6800": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6800-9b88c697.jpg",
+    "searchQuery": "person ascending neon lit staircase at night",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:43:35.841Z",
+    "lastUpdated": "2026-09-16T18:43:35.841Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-6800-9b88c697.jpg": "2ddtqrozew_1789584201652_file_0AFCikBMYP.JPG"
+    },
+    "uploadContentHash": "71f97fd7b63dcd550dba4ee07d27a8ec31cfea3979cd149f2602a471e5d86eb9",
+    "caption": "person ascending neon lit staircase at night"
+  },
+  "uploads/hero-dsc02698": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02698-26d7dc8c.jpg",
+    "searchQuery": "bride in white gown holding pink bouquet",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:46:32.080Z",
+    "lastUpdated": "2026-09-16T18:46:32.080Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc02698-26d7dc8c.jpg": "2ddtqrozew_1789584389720_file_aJGt3hoMzh.jpg"
+    },
+    "uploadContentHash": "19c164b947f4216350a4e9d9bead622e43bf405c3290cddd5ac492b3328c88b2",
+    "caption": "bride in white gown holding pink bouquet"
+  },
+  "uploads/hero-dsc02891": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02891-6b2100ef.jpg",
+    "searchQuery": "bride groom kissing under tree branches",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:46:33.774Z",
+    "lastUpdated": "2026-09-16T18:46:33.774Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc02891-6b2100ef.jpg": "2ddtqrozew_1789584389732_file_dECVQV34Tk.jpg"
+    },
+    "uploadContentHash": "95e79318f39d6f43ad1c7f1eae89fa3e3949e7ea17ac128abf792ba91b60796b",
+    "caption": "bride groom kissing under tree branches"
+  },
+  "uploads/hero-dsc03255": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc03255-9c6c1069.jpg",
+    "searchQuery": "five men in suits on porch",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:46:35.854Z",
+    "lastUpdated": "2026-09-16T18:46:35.854Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc03255-9c6c1069.jpg": "2ddtqrozew_1789584389740_file_jaD3XGpkey.jpg"
+    },
+    "uploadContentHash": "e87471f253b416ebd9fba09573ea538365e116f01aafce9119002b611e0cad78",
+    "caption": "five men in suits on porch"
+  },
+  "uploads/hero-dsc03316": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc03316-110cceeb.jpg",
+    "searchQuery": "bride in white gown holding pink flowers",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:46:37.759Z",
+    "lastUpdated": "2026-09-16T18:46:37.759Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc03316-110cceeb.jpg": "2ddtqrozew_1789584389750_file_bxHhYO77Wi.jpg"
+    },
+    "uploadContentHash": "104a287da311e137dbe2a06634234ab8c16cf191189385ae9766d6c59554278c",
+    "caption": "bride in white gown holding pink flowers"
+  },
+  "gallery/portrait-neon-stairs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-stairs-6abeb909.jpg",
+    "searchQuery": "man sitting on stairs blue neon lighting",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:04.042Z",
+    "lastUpdated": "2026-09-16T18:48:04.042Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-neon-stairs-6abeb909.jpg": "2ddtqrozew_1789584198899_file_4Ix7OeTZRV.JPG"
+    },
+    "uploadContentHash": "f0f0130e169338d0e1056a2d70152589b1450c635b34837318e98953fb2d0544",
+    "caption": "man sitting on stairs blue neon lighting"
+  },
+  "gallery/wedding-bride-bouquet": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-bride-bouquet-26d7dc8c.jpg",
+    "searchQuery": "bride in white gown holding pink bouquet",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:06.268Z",
+    "lastUpdated": "2026-09-16T18:48:06.268Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-wedding-bride-bouquet-26d7dc8c.jpg": "2ddtqrozew_1789584389720_file_aJGt3hoMzh.jpg"
+    },
+    "uploadContentHash": "19c164b947f4216350a4e9d9bead622e43bf405c3290cddd5ac492b3328c88b2",
+    "caption": "bride in white gown holding pink bouquet"
+  },
+  "gallery/wedding-kiss-tree": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-kiss-tree-6b2100ef.jpg",
+    "searchQuery": "bride groom kissing under tree branches",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:07.642Z",
+    "lastUpdated": "2026-09-16T18:48:07.642Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-wedding-kiss-tree-6b2100ef.jpg": "2ddtqrozew_1789584389732_file_dECVQV34Tk.jpg"
+    },
+    "uploadContentHash": "95e79318f39d6f43ad1c7f1eae89fa3e3949e7ea17ac128abf792ba91b60796b",
+    "caption": "bride groom kissing under tree branches"
+  },
+  "gallery/wedding-bride-flowers": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-bride-flowers-110cceeb.jpg",
+    "searchQuery": "bride in white gown holding pink flowers",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:09.189Z",
+    "lastUpdated": "2026-09-16T18:48:09.189Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-wedding-bride-flowers-110cceeb.jpg": "2ddtqrozew_1789584389750_file_bxHhYO77Wi.jpg"
+    },
+    "uploadContentHash": "104a287da311e137dbe2a06634234ab8c16cf191189385ae9766d6c59554278c",
+    "caption": "bride in white gown holding pink flowers"
+  },
+  "gallery/portrait-neon-cash": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-cash-91e0c119.jpg",
+    "searchQuery": "man displaying cash neon stairwell",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:11.019Z",
+    "lastUpdated": "2026-09-16T18:48:11.019Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-neon-cash-91e0c119.jpg": "2ddtqrozew_1789584201645_file_1ZDdRoMvEm.JPG"
+    },
+    "uploadContentHash": "ea627cdc64cb5e63692506ca1e43787432462e4f23055a7bf56b21877ab9d65e",
+    "caption": "man displaying cash neon stairwell"
+  },
+  "gallery/portrait-neon-staircase": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-staircase-9b88c697.jpg",
+    "searchQuery": "person ascending neon lit staircase at night",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:12.721Z",
+    "lastUpdated": "2026-09-16T18:48:12.721Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-neon-staircase-9b88c697.jpg": "2ddtqrozew_1789584201652_file_0AFCikBMYP.JPG"
+    },
+    "uploadContentHash": "71f97fd7b63dcd550dba4ee07d27a8ec31cfea3979cd149f2602a471e5d86eb9",
+    "caption": "person ascending neon lit staircase at night"
+  },
+  "gallery/events-wrestler-flip": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-events-wrestler-flip-f92666ff.jpg",
+    "searchQuery": "wrestler performing takedown high school match",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:13.073Z",
+    "lastUpdated": "2026-09-16T18:48:13.073Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-events-wrestler-flip-f92666ff.jpg": "2ddtqrozew_1789584198877_file_H4IJUsBSFe.JPG"
+    },
+    "uploadContentHash": "b0ac82a623dd8d88730d87ed4bc29f1794262d68cd7e729c9630a71672508934",
+    "caption": "wrestler performing takedown high school match"
+  },
+  "gallery/events-football-stadium": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-events-football-stadium-49fbd6ce.jpg",
+    "searchQuery": "crowded football stadium game day",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:16.194Z",
+    "lastUpdated": "2026-09-16T18:48:16.194Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-events-football-stadium-49fbd6ce.jpg": "2ddtqrozew_1789584198886_file_4paG0OxsyB.JPG"
+    },
+    "uploadContentHash": "bf3f2e8b76d148d2e81ede8454207e26854267ee9d2257e9950cf63175a24bf0",
+    "caption": "crowded football stadium game day"
+  },
+  "gallery/wedding-groomsmen-porch": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-groomsmen-porch-9c6c1069.jpg",
+    "searchQuery": "five men in suits on porch",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:18.054Z",
+    "lastUpdated": "2026-09-16T18:48:18.054Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-wedding-groomsmen-porch-9c6c1069.jpg": "2ddtqrozew_1789584389740_file_jaD3XGpkey.jpg"
+    },
+    "uploadContentHash": "e87471f253b416ebd9fba09573ea538365e116f01aafce9119002b611e0cad78",
+    "caption": "five men in suits on porch"
+  },
+  "gallery/portrait-neon-money": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-money-2b57d4f8.jpg",
+    "searchQuery": "man wearing sunglasses holding money urban",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:29.824Z",
+    "lastUpdated": "2026-09-16T18:48:29.824Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-neon-money-2b57d4f8.jpg": "2ddtqrozew_1789584198905_file_a_AVW9eSyK.JPG"
+    },
+    "uploadContentHash": "06409c151651cf477695911e10d04d96fcbf0a934e33421c4669d287b4c619fd",
+    "caption": "man wearing sunglasses holding money urban"
+  },
+  "gallery/street-demon-statue": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-street-demon-statue-bfc62e56.jpg",
+    "searchQuery": "astronaut sitting red stage darkness",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-street-demon-statue-ec9537ba.jpg"
+    ],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:30.679Z",
+    "lastUpdated": "2026-09-23T00:52:36.891Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-street-demon-statue-ec9537ba.jpg": "2ddtqrozew_1789584150285_file_MYyiuDnr7A.JPG",
+      "/airo-assets/uploads/gallery-street-demon-statue-bfc62e56.jpg": "2ddtqrozew_1790124732845_file_zWW7KwA2OT.JPG"
+    },
+    "uploadContentHash": "538d2590c44e7cdb092e383d563087e332c0af8f49e214b106cfebe6a2150525",
+    "caption": "astronaut sitting red stage darkness"
+  },
+  "gallery/portrait-couple-city": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-couple-city-20c36696.jpg",
+    "searchQuery": "couple posing overlooking city landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:32.844Z",
+    "lastUpdated": "2026-09-16T18:48:32.844Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-couple-city-20c36696.jpg": "2ddtqrozew_1789584150278_file_37PcGkvFhM.JPEG"
+    },
+    "uploadContentHash": "e5b123a536cd1596c741a93ab2819c4f1bcce13e8d8160aac11cf7535b0a4d30",
+    "caption": "couple posing overlooking city landscape"
+  },
+  "gallery/portrait-man-bulldog": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-bulldog-6f23afcf.jpg",
+    "searchQuery": "man holding french bulldog with cash",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:34.636Z",
+    "lastUpdated": "2026-09-16T18:48:34.636Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-man-bulldog-6f23afcf.jpg": "2ddtqrozew_1789584148472_file__yLQbyVeuY.JPG"
+    },
+    "uploadContentHash": "705cbd287697172bfaea44c8ba47ed277735d41ca87582d684249e7fd4888091",
+    "caption": "man holding french bulldog with cash"
+  },
+  "gallery/portrait-man-bird-night": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-bird-night-022b76a1.jpg",
+    "searchQuery": "young man holding bird at night",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:35.914Z",
+    "lastUpdated": "2026-09-16T18:48:35.914Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-man-bird-night-022b76a1.jpg": "2ddtqrozew_1789584148500_file_72RjbNrwU2.JPG"
+    },
+    "uploadContentHash": "5b58452689b50cb3152f1f795bca2d8508605431d47a22046e5f8ca109b6c026",
+    "caption": "young man holding bird at night"
+  },
+  "gallery/portrait-man-cat-stairs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-cat-stairs-4a6a3b3b.jpg",
+    "searchQuery": "man holding cat on dark stairwell",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:37.293Z",
+    "lastUpdated": "2026-09-16T18:48:37.293Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-man-cat-stairs-4a6a3b3b.jpg": "2ddtqrozew_1789584148493_file_I8U_RLr1Mz.JPG"
+    },
+    "uploadContentHash": "eedd3d65300d7061df662dd434767af56237a38c8f65e5519770b78dd16e6bb0",
+    "caption": "man holding cat on dark stairwell"
+  },
+  "gallery/landscape-winter-river": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-landscape-winter-river-422c9564.jpg",
+    "searchQuery": "person standing by river winter landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:37.797Z",
+    "lastUpdated": "2026-09-16T18:48:37.797Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-landscape-winter-river-422c9564.jpg": "2ddtqrozew_1789584148464_file_RzCiw5tLf3.JPG"
+    },
+    "uploadContentHash": "da3e6eecefcbee3c6963bea4515c082fe40f6b2e41a22ce1502ef65fb162a599",
+    "caption": "person standing by river winter landscape"
+  },
+  "gallery/landscape-moon": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-landscape-moon-05fc6b74.jpg",
+    "searchQuery": "crescent moon with cratered surface",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T18:48:40.085Z",
+    "lastUpdated": "2026-09-16T18:48:40.085Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-landscape-moon-05fc6b74.jpg": "2ddtqrozew_1789584198871_file_5r736DaEF-.JPG"
+    },
+    "uploadContentHash": "d06ac3957dbd2113182b299610dc4e22474126fcac735b8d7fb72aae92dc62b0",
+    "caption": "crescent moon with cratered surface"
+  },
+  "uploads/hero-dsc02574": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02574-cecb5765.jpg",
+    "searchQuery": "man sitting on wooden chair desert landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T19:06:08.961Z",
+    "lastUpdated": "2026-09-16T19:06:08.961Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc02574-cecb5765.jpg": "2ddtqrozew_1789585567578_file_d1Vnoh8ia9.JPEG"
+    },
+    "uploadContentHash": "22ad4d6276ccd9c31dab6871b544785e0b5259972b655c341b9081a9291013a6",
+    "caption": "man sitting on wooden chair desert landscape"
+  },
+  "uploads/hero-dsc02579": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02579-3759e493.jpg",
+    "searchQuery": "man smoking in desert landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T19:06:10.521Z",
+    "lastUpdated": "2026-09-16T19:06:10.521Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc02579-3759e493.jpg": "2ddtqrozew_1789585567584_file__xqDEMVjWP.JPEG"
+    },
+    "uploadContentHash": "b18f041aa39984f2f07461670499263eacaa7ce099d1175f855baaf7dcc8fd8e",
+    "caption": "man smoking in desert landscape"
+  },
+  "gallery/portrait-desert-smoking": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-desert-smoking-d8f48fe6.jpg",
+    "searchQuery": "man smoking in desert landscape",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T19:14:20.651Z",
+    "lastUpdated": "2026-09-16T19:14:20.651Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-desert-smoking-d8f48fe6.jpg": "2ddtqrozew_1789585606306_file_oJImcbQy6S.jpg"
+    },
+    "uploadContentHash": "3759e493790595dc86280d134440347b0525ce689c6b1bed55b4e461925250ec",
+    "caption": "man smoking in desert landscape"
+  },
+  "gallery/portrait-desert-chair": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-desert-chair-805b3bc7.jpg",
+    "searchQuery": "man sitting desert landscape mountains cacti",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T19:14:25.485Z",
+    "lastUpdated": "2026-09-16T19:14:25.485Z",
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-portrait-desert-chair-805b3bc7.jpg": "2ddtqrozew_1789585606309_file_PYV3DmLcDh.jpg"
+    },
+    "uploadContentHash": "cecb5765b0305191f793d9689e23e7816f2b004ae20906cc66afe017dfeac09b",
+    "caption": "man sitting desert landscape mountains cacti"
+  },
+  "uploads/hero-promotional-1": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-promotional-1-af9cf6d7.mov",
+    "searchQuery": "hero promotional video showcase",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T19:39:06.518Z",
+    "lastUpdated": "2026-09-16T19:39:06.518Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-promotional-1-af9cf6d7.mov": "2ddtqrozew_1789587546068_file_XyLVPwqjLv.MOV"
+    },
+    "uploadContentHash": "af9cf6d725886730c3cd42a0880ca3658aae3130c60e863e832e436840108ec7",
+    "caption": "hero promotional video showcase"
+  },
+  "uploads/hero-img-7313": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-7313-1e91f89c.jpg",
+    "searchQuery": "bearded man operating professional video camera",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:41:00.842Z",
+    "lastUpdated": "2026-09-16T20:41:00.842Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-img-7313-1e91f89c.jpg": "2ddtqrozew_1789591260489_file_-gV2hy9kHh.JPG"
+    },
+    "uploadContentHash": "4982cccaca6dfe90bb8c2da941e6fb9697eef310909398b420f948ea74252e86",
+    "caption": "bearded man operating professional video camera"
+  },
+  "uploads/hero-barber-promo-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-barber-promo-thumbnail-ef7bce24.jpg",
+    "searchQuery": "barber using clippers on clients hair",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:56.309Z",
+    "lastUpdated": "2026-09-16T20:50:56.309Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-barber-promo-thumbnail-ef7bce24.jpg": "2ddtqrozew_1789591855573_file_LkTqqTiWeD.jpg"
+    },
+    "uploadContentHash": "30b684cfffc4f3b3fe1ef603d59403cc4e25dd1812f928426814071715944a4b",
+    "caption": "barber using clippers on clients hair"
+  },
+  "uploads/hero-brand-promo-1-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-brand-promo-1-thumbnail-9a396a50.jpg",
+    "searchQuery": "two people walking through modern corridor",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:57.124Z",
+    "lastUpdated": "2026-09-16T20:50:57.124Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-brand-promo-1-thumbnail-9a396a50.jpg": "2ddtqrozew_1789591855575_file_06K2g-j3Ay.jpg"
+    },
+    "uploadContentHash": "82b739943bcf1d3c96cd603e06926cc59162ff05952e492b2e41d6b4d2b3315f",
+    "caption": "two people walking through modern corridor"
+  },
+  "uploads/hero-brand-promo-2-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-brand-promo-2-thumbnail-ccf1ee3b.jpg",
+    "searchQuery": "white t-shirt with ne logo print",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:57.744Z",
+    "lastUpdated": "2026-09-16T20:50:57.744Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-brand-promo-2-thumbnail-ccf1ee3b.jpg": "2ddtqrozew_1789591855576_file_gLeHCKOlCN.jpg"
+    },
+    "uploadContentHash": "1885455723b01312ff7c59957a2809d9b0d9d390e1edb38caff3926a707a403b",
+    "caption": "white t-shirt with ne logo print"
+  },
+  "uploads/hero-documentary-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-documentary-thumbnail-c09d035c.jpg",
+    "searchQuery": "colorful street mural water life theme",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:58.427Z",
+    "lastUpdated": "2026-09-16T20:50:58.427Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-documentary-thumbnail-c09d035c.jpg": "2ddtqrozew_1789591855576_file__RNQG3hG3d.jpg"
+    },
+    "uploadContentHash": "d6473fe47108e51ece78e9ba7a26338c9e74862bc39644827c0fbabd569552a0",
+    "caption": "colorful street mural water life theme"
+  },
+  "uploads/hero-narrative-1-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-narrative-1-thumbnail-79d37952.jpg",
+    "searchQuery": "surveillance camera footage person wearing glasses",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:59.067Z",
+    "lastUpdated": "2026-09-16T20:50:59.067Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-narrative-1-thumbnail-79d37952.jpg": "2ddtqrozew_1789591855578_file_jpUKSNWf4P.jpg"
+    },
+    "uploadContentHash": "0691dc8a4af05ad5648915b444c2a7571145260638000df439250d46bbe418e8",
+    "caption": "surveillance camera footage person wearing glasses"
+  },
+  "uploads/hero-narrative-2-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-narrative-2-thumbnail-92f16b96.jpg",
+    "searchQuery": "man wearing mexican flag beanie portrait",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:50:59.677Z",
+    "lastUpdated": "2026-09-16T20:50:59.677Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-narrative-2-thumbnail-92f16b96.jpg": "2ddtqrozew_1789591855946_file_i3X7fB-CxJ.jpg"
+    },
+    "uploadContentHash": "9d47671bedc6310a1e20521e7c78135b404f7b404308148b8c8294995f49b3f9",
+    "caption": "man wearing mexican flag beanie portrait"
+  },
+  "videography/barber-promo-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-barber-promo-thumb.jpg",
+    "searchQuery": "barber using electric clipper on clients hair",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:51:45.715Z",
+    "lastUpdated": "2026-09-16T20:51:45.715Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-barber-promo-thumb-0d4328ca.jpg": "2ddtqrozew_1789591889281_file_RrFSKSgT5N.jpg"
+    },
+    "uploadContentHash": "ef7bce244e5c35544c6b451a0e98e503ac6e35f257b5171b96ae3074b3261128",
+    "caption": "barber using electric clipper on clients hair"
+  },
+  "videography/brand-promo-1-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-brand-promo-1-thumb.jpg",
+    "searchQuery": "two people walking through modern corridor",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:51:50.637Z",
+    "lastUpdated": "2026-09-16T20:51:50.637Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-brand-promo-1-thumb-cb619fe6.jpg": "2ddtqrozew_1789591889282_file_qY_b1x5tpK.jpg"
+    },
+    "uploadContentHash": "9a396a5020c4acdd9b8b73cc110761981a44d1f54417575caf210653915d1986",
+    "caption": "two people walking through modern corridor"
+  },
+  "videography/brand-promo-2-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-brand-promo-2-thumb.jpg",
+    "searchQuery": "white t-shirt with ne logo print",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:51:55.110Z",
+    "lastUpdated": "2026-09-16T20:51:55.110Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-brand-promo-2-thumb-d1fef4ea.jpg": "2ddtqrozew_1789591889283_file_6kJuVj8KRJ.jpg"
+    },
+    "uploadContentHash": "ccf1ee3b026302783238edbc5b72c611e2a27f0bb042a3bbd6957b3e694e0ef4",
+    "caption": "white t-shirt with ne logo print"
+  },
+  "videography/narrative-2-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-narrative-2-thumb.jpg",
+    "searchQuery": "man wearing mexican flag beanie portrait",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:51:58.866Z",
+    "lastUpdated": "2026-09-16T20:51:58.866Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-narrative-2-thumb-68f0f783.jpg": "2ddtqrozew_1789591889447_file_oUNatWXJ9i.jpg"
+    },
+    "uploadContentHash": "92f16b963be1868b69fe0fdac2e555dfdf8b40349f45e7f340e50337ba43ea43",
+    "caption": "man wearing mexican flag beanie portrait"
+  },
+  "videography/narrative-1-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-narrative-1-thumb.jpg",
+    "searchQuery": "surveillance camera footage person wearing glasses",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:52:03.105Z",
+    "lastUpdated": "2026-09-16T20:52:03.105Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-narrative-1-thumb-4cfab30e.jpg": "2ddtqrozew_1789591889284_file_GIoQOZNxyJ.jpg"
+    },
+    "uploadContentHash": "79d3795259c3ab8e5830cdc3d29b497cf0f7d2555eb9cacb5eae5da5e05ede68",
+    "caption": "surveillance camera footage person wearing glasses"
+  },
+  "videography/documentary-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-documentary-thumb.jpg",
+    "searchQuery": "colorful street mural water life theme",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-16T20:52:09.950Z",
+    "lastUpdated": "2026-09-16T20:52:09.950Z",
+    "uploadSources": {
+      "/airo-assets/uploads/videography-documentary-thumb-2f856294.jpg": "2ddtqrozew_1789591889284_file_y8cG5MtCfM.jpg"
+    },
+    "uploadContentHash": "c09d035ca6002ffbfd1c11ddb4f0403c98433c6c2bd3d20898db34e1a779bd54",
+    "caption": "colorful street mural water life theme"
+  },
+  "uploads/hero-dsc01633": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01633-bfc62e56.jpg",
+    "searchQuery": "astronaut sitting red stage darkness",
+    "alternatives": [],
+    "userModified": true,
+    "createdAt": "2026-09-23T00:52:14.428Z",
+    "lastUpdated": "2026-09-23T00:52:14.428Z",
+    "uploadSources": {
+      "/airo-assets/uploads/uploads-hero-dsc01633-bfc62e56.jpg": "2ddtqrozew_1790124732845_file_zWW7KwA2OT.JPG"
+    },
+    "uploadContentHash": "538d2590c44e7cdb092e383d563087e332c0af8f49e214b106cfebe6a2150525",
+    "caption": "astronaut sitting red stage darkness"
+  },
+  "gallery/photo-1A": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1A-optimized.webp" },
+  "gallery/photo-1B": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1B-optimized.webp" },
+  "gallery/photo-1C": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1C-optimized.webp" },
+  "gallery/photo-1D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1D-optimized.webp" },
+  "gallery/photo-1E": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1E-optimized.webp" },
+  "gallery/photo-1F": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1F-optimized.webp" },
+  "gallery/photo-1G": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1G-optimized.webp" },
+  "gallery/photo-1I": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1I-optimized.webp" },
+  "gallery/photo-1J": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1J-optimized.webp" },
+  "gallery/photo-1K": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1K-optimized.webp" },
+  "gallery/photo-2B": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2B-optimized.webp" },
+  "gallery/photo-2D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2D-optimized.webp" },
+  "gallery/photo-2E": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2E-optimized.webp" },
+  "gallery/photo-2F": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2F-optimized.webp" },
+  "gallery/photo-2I": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2I-optimized.webp" },
+  "gallery/photo-2J": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2J-optimized.webp" },
+  "gallery/photo-3D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-3D-optimized.webp" },
+  "imported/image-1790124757312": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-street-demon-statue-ec9537ba.jpg",
+    "searchQuery": "red demon statue holding fan night",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-street-demon-statue-ec9537ba.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/street-demon-statue",
+    "createdAt": "2026-09-23T00:52:37.315Z",
+    "lastUpdated": "2026-09-23T00:52:37.315Z",
+    "caption": "red demon statue holding fan night"
+  }
+}

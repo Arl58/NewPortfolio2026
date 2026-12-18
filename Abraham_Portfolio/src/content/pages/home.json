@@ -1,0 +1,69 @@
+{
+  "hero": {
+    "name": "Abraham Lopez",
+    "descriptor": "Photographer & Videographer"
+  },
+  "videography": {
+    "label": "Videography",
+    "featured": {
+      "title": "Documentary",
+      "description": "Real stories, honestly told.",
+      "youtubeId": "cPsbPWNGjGA"
+    },
+    "categories": [
+      {
+        "id": "cat-doc",
+        "label": "Documentary",
+        "videos": [
+          {
+            "id": "v-doc1",
+            "title": "Documentary",
+            "youtubeId": "cPsbPWNGjGA"
+          }
+        ]
+      },
+      {
+        "id": "cat-narrative",
+        "label": "Narrative Short Films",
+        "videos": [
+          {
+            "id": "v-nar1",
+            "title": "Narrative Film I",
+            "youtubeId": "uHTn6JahKm8"
+          },
+          {
+            "id": "v-nar2",
+            "title": "Narrative Film II",
+            "youtubeId": "ZnakxGeq5RU"
+          }
+        ]
+      },
+      {
+        "id": "cat-promo",
+        "label": "Brand & Promotional",
+        "videos": [
+          {
+            "id": "v-promo1",
+            "title": "Brand Promo I",
+            "youtubeId": "ZP1kj9LXJbM"
+          },
+          {
+            "id": "v-promo2",
+            "title": "Brand Promo II",
+            "youtubeId": "fAa2tkEztzo"
+          },
+          {
+            "id": "v-barber",
+            "title": "Barber Promo",
+            "youtubeId": "6vP5K_6urzs"
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "label": "Work Together",
+    "tagline": "Open to photography, film, and creative collaborations.",
+    "submitLabel": "Send Inquiry"
+  }
+}

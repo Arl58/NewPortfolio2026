@@ -1,0 +1,405 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-fcdfa9eb.png",
+    "naturalOrientation": "horizontal"
+  },
+  "pages/home/photo-portrait-solo": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2289933114",
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    }
+  },
+  "pages/home/photo-commercial": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2266694594",
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    }
+  },
+  "pages/home/video-commercial-thumb": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1501462495",
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    }
+  },
+  "pages/home/photo-couple-portrait": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2199609399",
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/video-wedding-thumb": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2246674902",
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    }
+  },
+  "pages/home/photo-wedding-1": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2260912486",
+    "requestedSize": {
+      "width": 800,
+      "height": 1100,
+      "fit": "cover"
+    }
+  },
+  "pages/home/photo-wedding-reception": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2227886181",
+    "requestedSize": {
+      "width": 1200,
+      "height": 800,
+      "fit": "cover"
+    }
+  },
+  "pages/home/video-event-thumb": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2272136010",
+    "requestedSize": {
+      "width": 800,
+      "height": 450,
+      "fit": "cover"
+    }
+  },
+  "pages/home/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-hero-abq-skyline.jpg",
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/af44d37d888889fcb4378510d2c7cc2a.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-hero-8ea861fb.jpg",
+      "sourceBytes": 240058,
+      "requestedSize": {
+        "width": 1920,
+        "height": 1080,
+        "fit": "cover"
+      }
+    }
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/3470fb99-1e68-440d-bdff-0eb1f4a31eaf/session/e7c9e341-5189-4ab0-ab6b-3662e31bad64/favicon-transparent-b21e7c39-f6b4-4e8a-ad98-d23a90e26e78/logo-logo.png"
+  },
+  "gallery/portrait-1": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2221999984",
+    "requestedSize": {
+      "width": 600,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "gallery/portrait-2": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1312641452",
+    "requestedSize": {
+      "width": 600,
+      "height": 900,
+      "fit": "cover"
+    }
+  },
+  "pages/about/hero": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-hero-abraham.jpg",
+    "requestedSize": {
+      "width": 1920,
+      "height": 800,
+      "fit": "cover"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/797e2b953c61b3b874d97c3e2cad9765.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-about-hero-02695ee5.jpg",
+      "sourceBytes": 180828,
+      "requestedSize": {
+        "width": 1920,
+        "height": 800,
+        "fit": "cover"
+      }
+    }
+  },
+  "uploads/hero-chatgpt-image-sep-11-2026-05-20-10-am": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-chatgpt-image-sep-11-2026-05-20-10-am-77627c98.png"
+  },
+  "gallery/photo-5": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2288203910"
+  },
+  "gallery/photo-7": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2149145835"
+  },
+  "gallery/photo-6": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1324295063"
+  },
+  "gallery/photo-4": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2249929752"
+  },
+  "gallery/photo-8": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2285370279"
+  },
+  "gallery/photo-3": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1214742536"
+  },
+  "uploads/hero-14c8a34c-7162-4477-a817-5f73ed0520e4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-14c8a34c-7162-4477-a817-5f73ed0520e4-422c9564.jpg"
+  },
+  "uploads/hero-dsc00368": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00368-6f23afcf.jpg"
+  },
+  "uploads/hero-dsc00372": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00372-a8e91e8c.jpg"
+  },
+  "uploads/hero-dsc00428": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00428-4a6a3b3b.jpg"
+  },
+  "uploads/hero-dsc00433": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc00433-022b76a1.jpg"
+  },
+  "uploads/hero-dsc01402": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01402-20c36696.jpg"
+  },
+  "uploads/hero-dsc01622": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01622-ec9537ba.jpg"
+  },
+  "uploads/hero-img-0991": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-0991-05fc6b74.jpg"
+  },
+  "uploads/hero-img-4879": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-4879-f92666ff.jpg"
+  },
+  "uploads/hero-img-5993": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-5993-49fbd6ce.jpg"
+  },
+  "uploads/hero-img-6797": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6797-6abeb909.jpg"
+  },
+  "uploads/hero-img-6798": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6798-2b57d4f8.jpg"
+  },
+  "uploads/hero-img-6799": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6799-91e0c119.jpg"
+  },
+  "uploads/hero-img-6800": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-6800-9b88c697.jpg"
+  },
+  "uploads/hero-dsc02698": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02698-26d7dc8c.jpg"
+  },
+  "uploads/hero-dsc02891": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02891-6b2100ef.jpg"
+  },
+  "uploads/hero-dsc03255": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc03255-9c6c1069.jpg"
+  },
+  "uploads/hero-dsc03316": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc03316-110cceeb.jpg"
+  },
+  "gallery/portrait-neon-stairs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-stairs-6abeb909.jpg"
+  },
+  "gallery/wedding-bride-bouquet": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-bride-bouquet-26d7dc8c.jpg"
+  },
+  "gallery/wedding-kiss-tree": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-kiss-tree-6b2100ef.jpg"
+  },
+  "gallery/wedding-bride-flowers": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-bride-flowers-110cceeb.jpg"
+  },
+  "gallery/portrait-neon-cash": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-cash-91e0c119.jpg"
+  },
+  "gallery/portrait-neon-staircase": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-staircase-9b88c697.jpg"
+  },
+  "gallery/events-wrestler-flip": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-events-wrestler-flip-f92666ff.jpg"
+  },
+  "gallery/events-football-stadium": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-events-football-stadium-49fbd6ce.jpg"
+  },
+  "gallery/wedding-groomsmen-porch": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-wedding-groomsmen-porch-9c6c1069.jpg"
+  },
+  "gallery/portrait-neon-money": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-neon-money-2b57d4f8.jpg"
+  },
+  "gallery/street-demon-statue": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-street-demon-statue-bfc62e56.jpg"
+  },
+  "gallery/portrait-couple-city": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-couple-city-20c36696.jpg"
+  },
+  "gallery/portrait-man-bulldog": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-bulldog-6f23afcf.jpg"
+  },
+  "gallery/portrait-man-bird-night": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-bird-night-022b76a1.jpg"
+  },
+  "gallery/portrait-man-cat-stairs": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-man-cat-stairs-4a6a3b3b.jpg"
+  },
+  "gallery/landscape-winter-river": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-landscape-winter-river-422c9564.jpg"
+  },
+  "gallery/landscape-moon": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-landscape-moon-05fc6b74.jpg"
+  },
+  "uploads/hero-dsc02574": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02574-cecb5765.jpg"
+  },
+  "uploads/hero-dsc02579": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc02579-3759e493.jpg"
+  },
+  "gallery/portrait-desert-smoking": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-desert-smoking-d8f48fe6.jpg"
+  },
+  "gallery/portrait-desert-chair": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-portrait-desert-chair-805b3bc7.jpg"
+  },
+  "gallery/photo-1A": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1A-optimized.webp" },
+  "gallery/photo-1B": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1B-optimized.webp" },
+  "gallery/photo-1C": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1C-optimized.webp" },
+  "gallery/photo-1D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1D-optimized.webp" },
+  "gallery/photo-1E": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1E-optimized.webp" },
+  "gallery/photo-1F": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1F-optimized.webp" },
+  "gallery/photo-1G": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1G-optimized.webp" },
+  "gallery/photo-1I": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1I-optimized.webp" },
+  "gallery/photo-1J": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1J-optimized.webp" },
+  "gallery/photo-1K": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-1K-optimized.webp" },
+  "gallery/photo-2B": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2B-optimized.webp" },
+  "gallery/photo-2D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2D-optimized.webp" },
+  "gallery/photo-2E": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2E-optimized.webp" },
+  "gallery/photo-2F": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2F-optimized.webp" },
+  "gallery/photo-2I": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2I-optimized.webp" },
+  "gallery/photo-2J": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-2J-optimized.webp" },
+  "gallery/photo-3D": { "mediaType": "image", "currentUrl": "/airo-assets/uploads/gallery-3D-optimized.webp" },
+  "uploads/hero-promotional-1": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-promotional-1-af9cf6d7.mov"
+  },
+  "uploads/hero-img-7313": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-img-7313-1e91f89c.jpg"
+  },
+  "uploads/hero-barber-promo-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-barber-promo-thumbnail-ef7bce24.jpg"
+  },
+  "uploads/hero-brand-promo-1-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-brand-promo-1-thumbnail-9a396a50.jpg"
+  },
+  "uploads/hero-brand-promo-2-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-brand-promo-2-thumbnail-ccf1ee3b.jpg"
+  },
+  "uploads/hero-documentary-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-documentary-thumbnail-c09d035c.jpg"
+  },
+  "uploads/hero-narrative-1-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-narrative-1-thumbnail-79d37952.jpg"
+  },
+  "uploads/hero-narrative-2-thumbnail": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-narrative-2-thumbnail-92f16b96.jpg"
+  },
+  "videography/barber-promo-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-barber-promo-thumb.jpg"
+  },
+  "videography/brand-promo-1-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-brand-promo-1-thumb.jpg"
+  },
+  "videography/brand-promo-2-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-brand-promo-2-thumb.jpg"
+  },
+  "videography/narrative-2-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-narrative-2-thumb.jpg"
+  },
+  "videography/narrative-1-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-narrative-1-thumb.jpg"
+  },
+  "videography/documentary-thumb": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/videography-documentary-thumb.jpg"
+  },
+  "uploads/hero-dsc01633": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-dsc01633-bfc62e56.jpg"
+  },
+  "imported/image-1790124757312": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-street-demon-statue-ec9537ba.jpg"
+  }
+}
